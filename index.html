@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>monkeytype</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="stats">
+            <div class="stat-item">
+                <span class="label">wpm</span>
+                <span id="wpm" class="value">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="label">acc</span>
+                <span id="acc" class="value">100%</span>
+            </div>
+        </div>
+        
+        <div class="typing-area">
+            <span class="cursor">|</span>
+            <input type="text" id="inputField" autofocus placeholder="Yozishni boshlang...">
+        </div>
+
+        <div class="restart-hint">Press <span class="key">Tab</span> to restart</div>
+        <script src="main.js"></script>
+    </div>
+</body>
+</html>

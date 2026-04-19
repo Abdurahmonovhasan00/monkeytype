@@ -1,0 +1,71 @@
+:root {
+    --bg-color: #323437;
+    --main-color: #e2b714;
+    --sub-color: #646669;
+    --text-color: #d1d0c5;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Roboto Mono', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 800px;
+    text-align: center;
+}
+
+.stats {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+}
+
+.label { color: var(--sub-color); font-size: 1rem; }
+.value { color: var(--main-color); display: block; font-weight: bold; }
+
+.typing-area {
+    position: relative;
+    font-size: 2rem;
+    color: var(--sub-color);
+    margin-bottom: 3rem;
+}
+
+#inputField {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-color);
+    font-family: inherit;
+    font-size: 1.8rem;
+    width: 100%;
+    text-align: center;
+}
+
+.cursor {
+    position: absolute;
+    color: var(--main-color);
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+.restart-hint {
+    color: var(--sub-color);
+    font-size: 0.9rem;
+}
+
+.key {
+    background: #444;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
